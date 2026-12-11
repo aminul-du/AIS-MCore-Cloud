@@ -71,6 +71,31 @@
       "size_bytes": 2182
     },
     {
+      "path": "docs/library-mirror/GCM-v1.0-CONFIG.example.yaml",
+      "sha256": "1836d08f517d1d68e7b4334b0915dbe2ad1ab63b557b9a873de0da29937631b4",
+      "size_bytes": 695
+    },
+    {
+      "path": "docs/library-mirror/GCM-v1.0-FILE-MANIFEST.json",
+      "sha256": "8df8057f2293f8f3082387256f47bcbb8ef4c0221fdfd4a172a7f3696d4d5273",
+      "size_bytes": 390
+    },
+    {
+      "path": "docs/library-mirror/GCM-v1.0-SHA256SUMS.txt",
+      "sha256": "d73250eb90aba88d7ad311ffe12b9d579bd7fc5c9cc0f22fd7741558044656ec",
+      "size_bytes": 1131
+    },
+    {
+      "path": "docs/library-mirror/LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md",
+      "sha256": "9949f72b46bb1ce7e9e79c7b5dced6287f1e1ede6fa80edee8d42a3c42c8bea5",
+      "size_bytes": 1851
+    },
+    {
+      "path": "docs/library-mirror/OWASP-MCP-ADOPTION-PROFILE-v1.0.md",
+      "sha256": "920902e99cbd3e3734faa5afc62e56cd68ff7879d4a14f65e821f95f176affbb",
+      "size_bytes": 2581
+    },
+    {
       "path": "docs/reports/INITIAL-FOUNDATION-REPORT.md",
       "sha256": "14bae3698063a7f6997b15b34353757cb398e1bf92b558756619d217224efae6",
       "size_bytes": 3486
