@@ -3,7 +3,7 @@
 > Automatically generated from the repository tree. Do not edit manually.
 
 - Branch: `feature/mcore-foundation-v1`
-- Tracked files indexed: **26**
+- Tracked files indexed: **27**
 
 ## Table of contents
 
@@ -44,6 +44,7 @@
 - [LOSSLESS-HISTORY-AND-PROVENANCE.md](../docs/history/LOSSLESS-HISTORY-AND-PROVENANCE.md)
 - [INITIAL-FOUNDATION-REPORT.md](../docs/reports/INITIAL-FOUNDATION-REPORT.md)
 - [REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md](../docs/reports/REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md)
+- [REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md](../docs/reports/REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md)
 - [PUBLIC-REPOSITORY-SECURITY-BOUNDARY.md](../docs/security/PUBLIC-REPOSITORY-SECURITY-BOUNDARY.md)
 - [THREAT-MODEL-v1.0.md](../docs/security/THREAT-MODEL-v1.0.md)
 - [MCORE-2050-MASTER-STRATEGY.md](../docs/strategy/MCORE-2050-MASTER-STRATEGY.md)

@@ -81,6 +81,11 @@
       "size_bytes": 3720
     },
     {
+      "path": "docs/reports/REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md",
+      "sha256": "b667627f720ef15c8438ab6f65659873e6a849c1bccdb395ba1959f2bdc436b4",
+      "size_bytes": 3831
+    },
+    {
       "path": "docs/security/PUBLIC-REPOSITORY-SECURITY-BOUNDARY.md",
       "sha256": "154d716a739bef0012281de6e1c6558f380ee74f95326d04bdd27ef4f29e0728",
       "size_bytes": 848
