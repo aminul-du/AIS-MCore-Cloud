@@ -6,7 +6,6 @@ import argparse
 import hashlib
 import json
 import subprocess
-from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -90,8 +89,6 @@ def render() -> tuple[str, str]:
         "algorithm": "SHA-256",
         "repository": "aminul-du/AIS-MCore-Cloud",
         "branch": git_value(["branch", "--show-current"], "unknown"),
-        "source_commit": git_value(["rev-parse", "HEAD"], "unknown"),
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "scope": "working-tree tracked files excluding this manifest and generated index",
         "files": manifest_entries,
     }
