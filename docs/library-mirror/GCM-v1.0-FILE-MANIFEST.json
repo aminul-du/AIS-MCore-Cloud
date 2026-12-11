@@ -1,0 +1,11 @@
+{
+  "project": "AIS-MCore-Cloud",
+  "release": "MCore GCM v1.0",
+  "source_library": "/AIS-MCore-Cloud",
+  "source_manifest_scope": "12 GCM package artifacts only",
+  "created": "2026-12-11",
+  "formats": ["md", "yaml", "json", "csv", "mmd"],
+  "secrets_included": false,
+  "production_deployment": false,
+  "note": "This package manifest does not cover every file in the Library folder."
+}
