@@ -1,0 +1,18 @@
+{
+  "project": "AIS-MCore-Cloud",
+  "release": "MCore GCM v1.0",
+  "repository": "aminul-du/MCoreCloud-Unified-Kernel",
+  "branch": "feature/gcm-v1.0-foundation",
+  "base_commit": "5dc23c7e7d1f8a404b7ce8a68c32f28887a76ce9",
+  "created": "2026-12-11",
+  "file_count": 12,
+  "formats": [
+    "md",
+    "yaml",
+    "json",
+    "csv",
+    "mmd"
+  ],
+  "secrets_included": false,
+  "production_deployment": false
+}
