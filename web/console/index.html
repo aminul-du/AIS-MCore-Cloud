@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="color-scheme" content="dark light">
+<meta name="description" content="AIS-MCore-Cloud control plane foundation preview"><title>AIS-MCore-Cloud · Control Center</title>
+<style>
+:root{font-family:Inter,ui-sans-serif,system-ui,sans-serif;color:#eaf0fb;background:#0b1020}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0,#1b3155 0,transparent 35%),#0b1020}header{padding:26px clamp(18px,5vw,64px);border-bottom:1px solid #26344c;display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}.brand{font-weight:800;font-size:1.1rem}.muted{color:#a9b8ce}main{max-width:1200px;margin:auto;padding:32px clamp(18px,5vw,64px) 64px}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.06;margin:.3em 0}.lead{max-width:760px;color:#b6c4d9;line-height:1.7}.pill{border:1px solid #4a668e;border-radius:999px;padding:7px 12px;color:#b9d8ff;font-size:.82rem}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:28px 0}.card{background:linear-gradient(145deg,#17243a,#101a2c);border:1px solid #2b3e5a;border-radius:18px;padding:20px;min-height:140px}.card h2{font-size:1rem;margin:0 0 12px}.value{font-size:1.3rem;font-weight:750}.card p{color:#a9b8ce;line-height:1.5;font-size:.92rem}button{border:1px solid #5377a6;background:#19395d;color:#fff;padding:11px 15px;border-radius:10px;font:inherit;cursor:pointer}button:focus-visible{outline:3px solid #80bfff;outline-offset:3px}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#080d18;padding:16px;border-radius:12px;color:#c9e3ff}footer{border-top:1px solid #26344c;padding:22px clamp(18px,5vw,64px);color:#8798b1}
+</style></head>
+<body>
+<header><div class="brand">◈ AIS-MCore-Cloud <span class="muted">/ Control Center</span></div><span class="pill">FOUNDATION · READ-ONLY</span></header>
+<main><span class="pill">Provider-neutral control plane</span><h1>One governed view.<br>Many infrastructure providers.</h1>
+<p class="lead">A modular control-plane foundation under AIS-PRO governance. This preview is static and uses no credentials, network calls or live provider data.</p>
+<section class="grid" aria-label="Platform status">
+<article class="card"><h2>Architecture</h2><div class="value">Modular monolith</div><p>Isolated adapters and versioned contracts.</p></article>
+<article class="card"><h2>Provider access</h2><div class="value">Read-only planned</div><p>No live provider connections in this scaffold.</p></article>
+<article class="card"><h2>Privileged writes</h2><div class="value">Disabled</div><p>Approval, policy and audit gates are mandatory before future enablement.</p></article>
+<article class="card"><h2>Deployment</h2><div class="value">Not deployed</div><p>Local engineering foundation only.</p></article></section>
+<section class="card"><h2>Provider catalog · planned integrations</h2><p>Ganeti · Proxmox VE · OpenStack · Kubernetes · AWS · OCI · Google Cloud · Azure</p><button id="showStatus" type="button">Show foundation status</button><pre id="status" hidden aria-live="polite"></pre></section></main>
+<footer>AIS-MCore-Cloud · Governed by AIS-PRO · No live infrastructure actions are available.</footer>
+<script>
+const button=document.getElementById("showStatus");const output=document.getElementById("status");
+button.addEventListener("click",()=>{output.hidden=false;output.textContent=JSON.stringify({mode:"static-preview",provider_connections:false,privileged_writes:false,production_ready:false},null,2);});
+</script></body></html>
