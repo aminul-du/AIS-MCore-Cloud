@@ -1,0 +1,18 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: GCM-v1.0-DELIVERY-PLAN.csv>
+index,id,phase,workstream,deliverable,priority,acceptance_criteria,status
+0,GCM-001,0,Governance,Architecture baseline and scope lock,P0,ADR accepted and versioned,planned
+1,GCM-002,0,Repository,Isolated feature branch,P0,main unchanged and base SHA recorded,done
+2,GCM-003,1,Platform,Service skeleton and health endpoint,P0,Local health endpoint and tests,planned
+3,GCM-004,1,Domain,Normalized resource models,P0,Schema and migration tests,planned
+4,GCM-005,1,Adapter,Ganeti read-only RAPI adapter,P0,Mock contract tests and lab validation,planned
+5,GCM-006,1,API,Inventory and provider health APIs,P0,OpenAPI and auth tests,planned
+6,GCM-007,1,UI,Control Center integration,P1,Provider health and freshness visible,planned
+7,GCM-008,2,Observability,Metrics and audit pipeline,P1,Correlation IDs and provenance,planned
+8,GCM-009,2,Intelligence,Explainable predictive rules,P1,Confidence and data freshness shown,planned
+9,GCM-010,2,MCP,Read-only MCP tools,P1,Tool allowlist and scope tests,planned
+10,GCM-011,3,Security,Approval and policy engine,P0,Unauthorized actions denied in tests,planned
+11,GCM-012,3,Automation,Dry-run job planner,P1,No provider writes; reproducible plan,planned
+12,GCM-013,4,Adapters,Proxmox and OpenStack discovery,P2,Adapter conformance reports,backlog
+13,GCM-014,4,Adapters,AWS GCP and Azure discovery,P2,Adapter conformance reports,backlog
+14,GCM-015,5,Release,Production rollout,P0,All gates pass and owner approval,blocked
