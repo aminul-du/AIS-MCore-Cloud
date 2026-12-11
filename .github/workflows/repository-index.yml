@@ -20,7 +20,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Generate table of contents and SHA-256 manifest
-        run: python scripts/update_repository_index.py
+        run: |
+          python scripts/update_repository_index.py
+          python scripts/update_repository_index.py --check
       - name: Commit generated metadata when changed
         run: |
           git add docs/INDEX.md docs/FILE-MANIFEST.json
