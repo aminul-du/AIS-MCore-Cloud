@@ -12,8 +12,8 @@
     },
     {
       "path": ".github/workflows/repository-index.yml",
-      "sha256": "3eb15ac065db15042a4530637ede559ba9edb56259669b5e91f13a16b4318ebc",
-      "size_bytes": 1199
+      "sha256": "86a2ab3f3e8576085dea8d2645fdbb83048f0ca4b405ad752dc6e20ed6cf4701",
+      "size_bytes": 1340
     },
     {
       "path": ".gitignore",
