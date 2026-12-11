@@ -3,7 +3,7 @@
 > Automatically generated from the repository tree. Do not edit manually.
 
 - Branch: `feature/mcore-foundation-v1`
-- Tracked files indexed: **33**
+- Tracked files indexed: **51**
 
 ## Table of contents
 
@@ -48,6 +48,24 @@
 - [LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md](../docs/library-mirror/LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md)
 - [OWASP-MCP-ADOPTION-PROFILE-v1.0.md](../docs/library-mirror/OWASP-MCP-ADOPTION-PROFILE-v1.0.md)
 - [README.md](../docs/library-mirror/README.md)
+- [GCM-v1.0-ADR-001-provider-neutral-control-plane.md](../docs/library-mirror/original/00-GOVERNANCE/GCM-v1.0-ADR-001-provider-neutral-control-plane.md)
+- [GCM-v1.0-README.md](../docs/library-mirror/original/00-GOVERNANCE/GCM-v1.0-README.md)
+- [OWASP-MCP-ADOPTION-PROFILE-v1.0.md](../docs/library-mirror/original/00-GOVERNANCE/OWASP-MCP-ADOPTION-PROFILE-v1.0.md)
+- [GCM-v1.0-ARCHITECTURE.md](../docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-ARCHITECTURE.md)
+- [GCM-v1.0-CAPABILITY-SCHEMA.json](../docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-CAPABILITY-SCHEMA.json)
+- [GCM-v1.0-FLOWCHART.mmd](../docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-FLOWCHART.mmd)
+- [GCM-v1.0-PROVIDER-CONTRACT.md](../docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-PROVIDER-CONTRACT.md)
+- [GCM-v1.0-API-OPENAPI.yaml](../docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-API-OPENAPI.yaml)
+- [GCM-v1.0-CONFIG.example.yaml](../docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-CONFIG.example.yaml)
+- [GCM-v1.0-DEPLOYMENT-RUNBOOK.md](../docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-DEPLOYMENT-RUNBOOK.md)
+- [GCM-v1.0-TEST-AND-ACCEPTANCE.md](../docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-TEST-AND-ACCEPTANCE.md)
+- [GCM-v1.0-SECURITY-THREAT-MODEL.md](../docs/library-mirror/original/04-SECURITY/GCM-v1.0-SECURITY-THREAT-MODEL.md)
+- [GCM-v1.0-DELIVERY-PLAN.csv](../docs/library-mirror/original/05-ROADMAP/GCM-v1.0-DELIVERY-PLAN.csv)
+- [CHANGELOG-v1.0.md](../docs/library-mirror/original/06-INTEGRITY/CHANGELOG-v1.0.md)
+- [GCM-v1.0-FILE-MANIFEST.json](../docs/library-mirror/original/06-INTEGRITY/GCM-v1.0-FILE-MANIFEST.json)
+- [GCM-v1.0-SHA256SUMS.txt](../docs/library-mirror/original/06-INTEGRITY/GCM-v1.0-SHA256SUMS.txt)
+- [LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md](../docs/library-mirror/original/06-INTEGRITY/LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md)
+- [SHA256SUMS.txt](../docs/library-mirror/original/06-INTEGRITY/SHA256SUMS.txt)
 - [INITIAL-FOUNDATION-REPORT.md](../docs/reports/INITIAL-FOUNDATION-REPORT.md)
 - [REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md](../docs/reports/REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md)
 - [REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md](../docs/reports/REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md)

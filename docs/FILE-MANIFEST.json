@@ -101,6 +101,96 @@
       "size_bytes": 2503
     },
     {
+      "path": "docs/library-mirror/original/00-GOVERNANCE/GCM-v1.0-ADR-001-provider-neutral-control-plane.md",
+      "sha256": "141b8c00f56eeb3f67edcd1a721863391c45fa85c2d2cc9edaa57e803b18709c",
+      "size_bytes": 868
+    },
+    {
+      "path": "docs/library-mirror/original/00-GOVERNANCE/GCM-v1.0-README.md",
+      "sha256": "538a0c12218e7bcfed6379baeb0e1ad43c2fff37cfdd29527b8bf7356029f348",
+      "size_bytes": 1460
+    },
+    {
+      "path": "docs/library-mirror/original/00-GOVERNANCE/OWASP-MCP-ADOPTION-PROFILE-v1.0.md",
+      "sha256": "50552e53f000a533dca78da6256f0cdff7a636e88daae8f8fb85633dc2236eef",
+      "size_bytes": 6881
+    },
+    {
+      "path": "docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-ARCHITECTURE.md",
+      "sha256": "09b208745587ec59415e85c64be2ed5fb6c6ef51d688e68d5091ffa4cf6ee891",
+      "size_bytes": 1996
+    },
+    {
+      "path": "docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-CAPABILITY-SCHEMA.json",
+      "sha256": "9749e4bccf66b3b26a06f159550a2743f8c60aafdbf98a746deb412bc123a66c",
+      "size_bytes": 1594
+    },
+    {
+      "path": "docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-FLOWCHART.mmd",
+      "sha256": "8513fb906a30118413d5ba7e8ea4df527d394207af5b5c7ba31181e2ef2b2a83",
+      "size_bytes": 616
+    },
+    {
+      "path": "docs/library-mirror/original/01-ARCHITECTURE/GCM-v1.0-PROVIDER-CONTRACT.md",
+      "sha256": "41a8a10261d5f2b6d6de2989c0ab1c7d9cc987d3ed24ae9e873a009a3b06e134",
+      "size_bytes": 1223
+    },
+    {
+      "path": "docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-API-OPENAPI.yaml",
+      "sha256": "3a06696f7c0c6c8865583b38a95a6df131fe472654a47edbca41f0d9a7e81526",
+      "size_bytes": 2748
+    },
+    {
+      "path": "docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-CONFIG.example.yaml",
+      "sha256": "1836d08f517d1d68e7b4334b0915dbe2ad1ab63b557b9a873de0da29937631b4",
+      "size_bytes": 695
+    },
+    {
+      "path": "docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-DEPLOYMENT-RUNBOOK.md",
+      "sha256": "f0cb61ad14b64135be889db0b1fd95a334be419a8e7f6dbf11aa3c58db39d416",
+      "size_bytes": 1162
+    },
+    {
+      "path": "docs/library-mirror/original/03-ENGINEERING/GCM-v1.0-TEST-AND-ACCEPTANCE.md",
+      "sha256": "954b97ffb4924456cdece70e9e237cd80cea90c860c785a9bd0744e6598baa2e",
+      "size_bytes": 1173
+    },
+    {
+      "path": "docs/library-mirror/original/04-SECURITY/GCM-v1.0-SECURITY-THREAT-MODEL.md",
+      "sha256": "9847f8607c24f0e265019caa3bdbff40c3e2f4da89af20e831fe18d710f76443",
+      "size_bytes": 1585
+    },
+    {
+      "path": "docs/library-mirror/original/05-ROADMAP/GCM-v1.0-DELIVERY-PLAN.csv",
+      "sha256": "ca0b987d98f7725ab9e40c37f6b51d1b5666c90f5b4ea4c11cb0426263937c1d",
+      "size_bytes": 1528
+    },
+    {
+      "path": "docs/library-mirror/original/06-INTEGRITY/CHANGELOG-v1.0.md",
+      "sha256": "1eaaaaf87b8d7a54c1ef387de01e4f9c5eed48bb52306faa7ff6b9efdf51177f",
+      "size_bytes": 451
+    },
+    {
+      "path": "docs/library-mirror/original/06-INTEGRITY/GCM-v1.0-FILE-MANIFEST.json",
+      "sha256": "259e45ebc8fc1b2aebcac87410af8022aec482add7ebdba9e28bf8069df843b2",
+      "size_bytes": 409
+    },
+    {
+      "path": "docs/library-mirror/original/06-INTEGRITY/GCM-v1.0-SHA256SUMS.txt",
+      "sha256": "d73250eb90aba88d7ad311ffe12b9d579bd7fc5c9cc0f22fd7741558044656ec",
+      "size_bytes": 1131
+    },
+    {
+      "path": "docs/library-mirror/original/06-INTEGRITY/LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md",
+      "sha256": "624cdecb6e3d5ff3e9c6dfedd9998e8ad5c504ba4887033aaaf5449b8a0a99ef",
+      "size_bytes": 9482
+    },
+    {
+      "path": "docs/library-mirror/original/06-INTEGRITY/SHA256SUMS.txt",
+      "sha256": "5b051e7636bf31a7661abc54fdf4aaf4b4be503940bb06755a63f2ecaa87e559",
+      "size_bytes": 1250
+    },
+    {
       "path": "docs/reports/INITIAL-FOUNDATION-REPORT.md",
       "sha256": "14bae3698063a7f6997b15b34353757cb398e1bf92b558756619d217224efae6",
       "size_bytes": 3486
