@@ -21,3 +21,11 @@ Inspect sources and repository state; make safe reversible changes on feature br
 
 ## Boundaries
 Use ADRs for material architecture changes. Do not edit AIS-PRO from here. No production deployment, paid cloud resources, provider writes or direct main-branch development in foundation phase.
+
+## Source-of-truth and navigation maintenance
+- `docs/strategy/MCORE-2050-MASTER-STRATEGY.md` is the strategic source of truth, subordinate to AIS-PRO.
+- `AGENTS.md` remains the concise operational instruction file; do not duplicate the entire strategy here.
+- Material architecture changes require a versioned ADR.
+- Keep `docs/INDEX.md` and `docs/FILE-MANIFEST.json` generated. Update them with `python scripts/update_repository_index.py`; verify with `--check`.
+- Never rewrite Git history. Preserve superseded governance documents and record upstream AIS-PRO source SHAs.
+- AIS-PRO network/port/tunnel rules apply to its reference deployment profile; generic adapters must remain provider/customer configurable.
