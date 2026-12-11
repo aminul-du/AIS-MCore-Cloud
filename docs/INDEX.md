@@ -3,7 +3,7 @@
 > Automatically generated from the repository tree. Do not edit manually.
 
 - Branch: `feature/mcore-foundation-v1`
-- Tracked files indexed: **32**
+- Tracked files indexed: **33**
 
 ## Table of contents
 
@@ -47,6 +47,7 @@
 - [GCM-v1.0-SHA256SUMS.txt](../docs/library-mirror/GCM-v1.0-SHA256SUMS.txt)
 - [LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md](../docs/library-mirror/LIBRARY-AND-REPOSITORY-AUDIT-v1.0.md)
 - [OWASP-MCP-ADOPTION-PROFILE-v1.0.md](../docs/library-mirror/OWASP-MCP-ADOPTION-PROFILE-v1.0.md)
+- [README.md](../docs/library-mirror/README.md)
 - [INITIAL-FOUNDATION-REPORT.md](../docs/reports/INITIAL-FOUNDATION-REPORT.md)
 - [REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md](../docs/reports/REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md)
 - [REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md](../docs/reports/REPOSITORY-AUDIT-AND-NAVIGATION-HANDOVER-v1.2.md)
