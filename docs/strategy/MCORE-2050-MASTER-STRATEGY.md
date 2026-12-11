@@ -1,6 +1,14 @@
-# MCore 2050 Master Strategy
+---
+id: MCORE-STRATEGY-2050-001
+title: MCore 2050 Master Strategy
+author_id: MCORE-FDR-AIS-001
+status: draft
+domain_scope: isolated-mcore
+quantization_profile: L0-Lossless
+last_reviewed: 2026-12-11
+---
 
-**Status:** Draft strategic direction; owner review required. **Version:** 1.0.0-draft. **Date:** 2026-12-11. **Authority:** Subordinate to AIS-PRO.
+**Version:** 1.0.0-draft. **Authority:** AIS-PRO is the parent source of truth; this document governs MCore implementation strategy only.
 
 ## North star
 Build a trustworthy, sovereign-capable, provider-neutral infrastructure control plane that lets organizations observe, govern, optimize and progressively orchestrate heterogeneous compute, network, storage, Kubernetes and AI workloads while retaining ownership of identity, data boundaries, policies, keys, evidence and operational decisions. 2050 is a planning horizon, not a delivery promise.
