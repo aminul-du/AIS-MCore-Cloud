@@ -102,8 +102,8 @@
     },
     {
       "path": "scripts/update_repository_index.py",
-      "sha256": "d6154d71ef637a02266f04e60da2ebed1d318c533e6eadaa1a29616601fefd68",
-      "size_bytes": 4594
+      "sha256": "8af019cff2a4915b6e7b133017ada49df1244813b1e31ec24e24c256c5ab1d6a",
+      "size_bytes": 4524
     },
     {
       "path": "services/control-plane/README.md",
