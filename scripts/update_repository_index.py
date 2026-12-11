@@ -61,7 +61,6 @@ def render() -> tuple[str, str]:
         "> Automatically generated from the repository tree. Do not edit manually.",
         "",
         f"- Branch: `{git_value(['branch', '--show-current'], 'unknown')}`",
-        f"- Commit: `{git_value(['rev-parse', 'HEAD'], 'unknown')}`",
         f"- Tracked files indexed: **{len([p for p in paths if p.relative_to(ROOT).as_posix() not in GENERATED])}**",
         "",
         "## Table of contents",
