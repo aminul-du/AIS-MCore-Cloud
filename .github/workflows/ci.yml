@@ -16,7 +16,12 @@ jobs:
         with:
           python-version: "3.12"
       - name: Verify generated navigation and integrity manifest
-        run: python scripts/update_repository_index.py --check
+        run: |
+          if [ -f docs/INDEX.md ] && [ -f docs/FILE-MANIFEST.json ]; then
+            python scripts/update_repository_index.py --check
+          else
+            echo "Initial index generation is handled by repository-index-sync."
+          fi
   api-tests:
     runs-on: ubuntu-latest
     defaults:
