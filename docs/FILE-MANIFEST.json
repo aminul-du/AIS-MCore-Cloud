@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".github/workflows/ci.yml",
-      "sha256": "71cd37500ece0cccce9c91dd2c53e5b33e489146f2a53971e1936267c4793d2c",
-      "size_bytes": 1387
+      "sha256": "960a8c3ac5c03b384c866657a506185824b1b833facc77be76cd7f356ee5f4b1",
+      "size_bytes": 793
     },
     {
       "path": ".github/workflows/repository-index.yml",
-      "sha256": "f4d6593d1aeae8efc0ba0d3e1ed14359651f94573b3fa21c019f9264279a9c94",
-      "size_bytes": 1127
+      "sha256": "3eb15ac065db15042a4530637ede559ba9edb56259669b5e91f13a16b4318ebc",
+      "size_bytes": 1199
     },
     {
       "path": ".gitignore",
