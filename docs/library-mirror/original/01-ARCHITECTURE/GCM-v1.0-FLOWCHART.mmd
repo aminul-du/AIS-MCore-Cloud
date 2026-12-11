@@ -1,0 +1,19 @@
+flowchart TD
+  A[Operator or AI Agent] --> B[Control Center / MCP]
+  B --> C[Identity and Policy]
+  C --> D[Provider-Neutral API]
+  D --> E[Provider Registry]
+  E --> F[Ganeti Adapter - first]
+  E --> G[Proxmox / OpenStack / AWS / GCP / Azure adapters]
+  F --> H[Provider APIs]
+  G --> H
+  H --> I[Normalized Inventory and Telemetry]
+  I --> J[Freshness and Quality Validation]
+  J --> K[Dashboard and Predictive Rules]
+  K --> L[Explainable Alerts and Reports]
+  D --> M[Audit and Evidence]
+  C --> N[Approval Gate]
+  N --> O[Dry-run Planner]
+  O --> P[Human-authorized Executor - later release]
+  P --> H
+  P --> M
