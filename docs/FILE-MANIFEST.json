@@ -1,0 +1,139 @@
+{
+  "schema_version": "1.0",
+  "algorithm": "SHA-256",
+  "repository": "aminul-du/AIS-MCore-Cloud",
+  "branch": "feature/mcore-foundation-v1",
+  "scope": "working-tree tracked files excluding this manifest and generated index",
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "sha256": "71cd37500ece0cccce9c91dd2c53e5b33e489146f2a53971e1936267c4793d2c",
+      "size_bytes": 1387
+    },
+    {
+      "path": ".github/workflows/repository-index.yml",
+      "sha256": "f4d6593d1aeae8efc0ba0d3e1ed14359651f94573b3fa21c019f9264279a9c94",
+      "size_bytes": 1127
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "a930e42675fd5ad4162d7659c903b8be02c7e75bf8fedf860b48e3cc3aeba034",
+      "size_bytes": 160
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "6e31916dea6be0b59e5b4c7db2588c28ed84245301a3957c27cf9257421dd2ff",
+      "size_bytes": 2806
+    },
+    {
+      "path": "README.md",
+      "sha256": "66f948a8bf3912d69393a7a146ec543730d2af66da059ec6b5f155b8b6d3026e",
+      "size_bytes": 3218
+    },
+    {
+      "path": "adapters/README.md",
+      "sha256": "251d7777318a17f0822cb7e6ebc3c53ad1d26fae9414d211af14e360c53498ba",
+      "size_bytes": 368
+    },
+    {
+      "path": "docs/architecture/AIS-PRO-TO-MCORE-TRACEABILITY.md",
+      "sha256": "981d5074c32b289288b7667d06897407a5f555f1824669cffc0ae1e6980306ec",
+      "size_bytes": 1097
+    },
+    {
+      "path": "docs/architecture/decisions/ADR-0001-modular-monolith.md",
+      "sha256": "ff173a57aeb739d14cd874863c657abb0ae7957f09761b87e1d0064fba241918",
+      "size_bytes": 1208
+    },
+    {
+      "path": "docs/deployment/DEPLOYMENT-STATUS.md",
+      "sha256": "f882cfbb6654374dd791b58f3aa743ccc8f73816c70a8eb423e5741b6d9c2b33",
+      "size_bytes": 733
+    },
+    {
+      "path": "docs/deployment/PUBLIC-TO-PRIVATE-TRANSITION.md",
+      "sha256": "9edf78050d3540bac9093a30dcec024b557c0bab918ce1d6a5425be829ce4aa7",
+      "size_bytes": 677
+    },
+    {
+      "path": "docs/governance/AIS-PRO-GOVERNANCE-INHERITANCE.md",
+      "sha256": "8f8bff582c5aedfa23311549b603a73e15b510deaf108f55c5529317ac0697dd",
+      "size_bytes": 1710
+    },
+    {
+      "path": "docs/governance/AIS-PRO-UPSTREAM-SNAPSHOT-2026-12-11.md",
+      "sha256": "282190d16a5683e9bd8c306133242aac650e5a4ca62275b00f9cb10fb48cbef6",
+      "size_bytes": 2781
+    },
+    {
+      "path": "docs/history/LOSSLESS-HISTORY-AND-PROVENANCE.md",
+      "sha256": "3001f20e42387eec7f7b48ef058050d537829c3ea66de96814effb1dc4f3880a",
+      "size_bytes": 2182
+    },
+    {
+      "path": "docs/reports/INITIAL-FOUNDATION-REPORT.md",
+      "sha256": "14bae3698063a7f6997b15b34353757cb398e1bf92b558756619d217224efae6",
+      "size_bytes": 3486
+    },
+    {
+      "path": "docs/reports/REPOSITORY-AUDIT-AND-CONTINUATION-v1.1.md",
+      "sha256": "0ada7236263cf309d71d1cda42f6c83e4c59062d772e7e10c8c72e17196bffa5",
+      "size_bytes": 3720
+    },
+    {
+      "path": "docs/security/PUBLIC-REPOSITORY-SECURITY-BOUNDARY.md",
+      "sha256": "154d716a739bef0012281de6e1c6558f380ee74f95326d04bdd27ef4f29e0728",
+      "size_bytes": 848
+    },
+    {
+      "path": "docs/security/THREAT-MODEL-v1.0.md",
+      "sha256": "348bf9e1f1e3d762c69c5ceff56bc766f2635ca2a67d997ef21aa9034ccca4b7",
+      "size_bytes": 1911
+    },
+    {
+      "path": "docs/strategy/MCORE-2050-MASTER-STRATEGY.md",
+      "sha256": "5662defc2524f9e06e010b2bdb1f8525e0b845505bef1a9e2eab8430a25eb201",
+      "size_bytes": 5348
+    },
+    {
+      "path": "packages/contracts/README.md",
+      "sha256": "83c937b7f9959b136cecaa590a8da501575fe8b3d9479e5a0e8381aac22ea8ce",
+      "size_bytes": 285
+    },
+    {
+      "path": "scripts/update_repository_index.py",
+      "sha256": "d6154d71ef637a02266f04e60da2ebed1d318c533e6eadaa1a29616601fefd68",
+      "size_bytes": 4594
+    },
+    {
+      "path": "services/control-plane/README.md",
+      "sha256": "c13d9a26cf5968a4616f06a6cb79c7a98ea74f74d4c1aeacf3f09d2e34b59166",
+      "size_bytes": 399
+    },
+    {
+      "path": "services/control-plane/pyproject.toml",
+      "sha256": "7cb298d7a4930806abc1729ef616adc86fd4cdfdd60a8b10734917b0370ed263",
+      "size_bytes": 664
+    },
+    {
+      "path": "services/control-plane/src/mcore_api/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size_bytes": 0
+    },
+    {
+      "path": "services/control-plane/src/mcore_api/main.py",
+      "sha256": "6a2893836a578908f2d7c3817ef74ca08b2dcbe3555c5a7128e9d494f3845c88",
+      "size_bytes": 1394
+    },
+    {
+      "path": "services/control-plane/tests/test_api.py",
+      "sha256": "fd7f77ec9249bff44c7d9da4b109a601c21cf0e8b21c1b20071c5a985b4fbf44",
+      "size_bytes": 848
+    },
+    {
+      "path": "web/console/index.html",
+      "sha256": "4a33e8a81af62a0919e2622ab0bde998b5aee7e63c639be3752eac808ef01231",
+      "size_bytes": 3659
+    }
+  ]
+}
